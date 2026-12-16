@@ -89,3 +89,67 @@ body{
     color:#16a34a;
 
 }
+
+.dashboard-card{
+
+    color:#fff;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.dashboard-card small{
+
+    font-size:15px;
+
+    opacity:.9;
+
+}
+
+.dashboard-card h2{
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    margin:8px 0;
+
+}
+
+.dashboard-card p{
+
+    margin:0;
+
+    opacity:.9;
+
+    font-size:14px;
+
+}
+
+.dashboard-card .icon{
+
+    font-size:60px;
+
+    opacity:.25;
+
+}
